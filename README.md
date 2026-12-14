@@ -1,12 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/neva-night.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/neva-day.png">
-  <img width="100%" src="./assets/neva-night.png" alt="На набережной Невы путешественник встретил чёрного кота. Ночью Дворцовый мост разведён, а утром по нему уже можно пройти.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bridge-night.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bridge-day.png">
+  <img width="100%" src="./assets/bridge-night.png" alt="Путешественник в синем плаще разговаривает с чёрным котом. Ночью мост разведён, а утром по нему уже можно пройти.">
 </picture>
 
 ## Привет, я Николай
 
-Я разработчик из Петербурга. На **C#** пишу инструменты для игр, а в **Unreal Engine** собираю прототипы.
+На **C#** пишу инструменты для разработки игр, а в **Unreal Engine** собираю прототипы.
 
 <table>
 <tr>
